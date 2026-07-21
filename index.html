@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurta Sets for Women — Dazzlers Couture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,350;0,9..144,500;0,9..144,600;1,9..144,450&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#1B2A4D;
+    --maroon-deep:#0F1B33;
+    --gold:#8C99A8;
+    --gold-light:#D7DCE2;
+    --ivory:#F4F6F9;
+    --card:#FFFFFF;
+    --ink:#1C222C;
+    --muted:#6E7784;
+    --line:#E2E6EB;
+    --green:#1F7A4D;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:'Jost', sans-serif; background:var(--ivory); color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  ul{list-style:none;}
+  button{font-family:inherit;}
+  h1,h2,h3,.display{font-family:'Fraunces', serif;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;} }
+
+  .app{max-width:1180px; margin:0 auto; position:relative;}
+
+  /* ===== PROMO MARQUEE ===== */
+  .marquee{
+    background:var(--maroon-deep); color:var(--gold-light); font-size:0.72rem; letter-spacing:0.06em;
+    padding:8px 16px; text-align:center; text-transform:uppercase;
+  }
+
+  /* ===== HEADER ===== */
+  header{background:var(--maroon); position:sticky; top:0; z-index:80; border-bottom:1px solid rgba(220,193,126,0.25);}
+  .header-row{
+    display:flex; align-items:center; justify-content:space-between; padding:14px 18px; gap:14px;
+  }
+  .icon-btn{
+    width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:rgba(255,255,255,0.06); color:var(--gold-light); cursor:pointer; position:relative;
+    transition:background .18s; border:none;
+  }
+  .icon-btn:hover{background:rgba(255,255,255,0.13);}
+  .badge{
+    position:absolute; top:-4px; right:-4px; background:var(--gold); color:var(--maroon-deep);
+    font-size:0.62rem; font-weight:700; border-radius:50%; width:17px; height:17px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .logo{
+    font-size:1.5rem; letter-spacing:0.06em; color:var(--ivory); text-align:center; font-weight:500;
+    display:flex; align-items:center; gap:9px; justify-content:center;
+  }
+  .logo img{height:34px; width:34px; object-fit:cover; border-radius:50%; background:var(--ivory); flex-shrink:0;}
+  .logo .wordmark{display:flex; flex-direction:column; line-height:1.05;}
+  .logo .wordmark .main{font-size:1.15rem;}
+  .logo .wordmark .sub{font-size:0.52rem; letter-spacing:0.22em; color:var(--gold-light); font-weight:400; text-transform:uppercase;}
+  .logo .dot{color:var(--gold);}
+  .header-left, .header-right{display:flex; gap:10px; align-items:center;}
+
+  /* ===== BREADCRUMB ===== */
+  .breadcrumb{
+    padding:14px 18px 0; font-size:0.78rem; color:var(--muted);
+  }
+  .breadcrumb .current{color:var(--ink); font-weight:500;}
+  .breadcrumb .sep{margin:0 6px; opacity:0.6;}
+
+  /* ===== SORT/FILTER/SIZE BAR ===== */
+  .tool-bar{
+    display:flex; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    margin-top:14px; background:var(--card);
+  }
+  .tool-btn{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:8px;
+    padding:14px 8px; font-size:0.86rem; font-weight:500; cursor:pointer; border:none; background:none;
+    color:var(--ink); border-right:1px solid var(--line); position:relative;
+  }
+  .tool-btn:last-child{border-right:none;}
+  .tool-btn.active{color:var(--maroon); font-weight:600;}
+  .tool-btn .dot-active{width:6px; height:6px; border-radius:50%; background:var(--gold); margin-left:2px;}
+
+  .tool-panel{
+    display:none; background:var(--card); border-bottom:1px solid var(--line); padding:18px;
+    animation:slideDown .2s ease;
+  }
+  .tool-panel.open{display:block;}
+  @keyframes slideDown{ from{opacity:0; transform:translateY(-6px);} to{opacity:1; transform:translateY(0);} }
+  .panel-title{font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); margin-bottom:10px; font-weight:600;}
+  .panel-row{display:flex; flex-wrap:wrap; gap:9px; margin-bottom:16px;}
+  .pill-option{
+    border:1px solid var(--line); border-radius:20px; padding:8px 15px; font-size:0.82rem; cursor:pointer;
+    transition:border-color .15s, background .15s, color .15s;
+  }
+  .pill-option.active{background:var(--maroon); border-color:var(--maroon); color:#fff;}
+  .panel-apply{
+    width:100%; background:var(--maroon); color:#fff; border:none; padding:12px; border-radius:4px;
+    font-weight:600; font-size:0.88rem; cursor:pointer; letter-spacing:0.02em;
+  }
+  .panel-apply:hover{background:var(--maroon-deep);}
+
+  /* ===== CATEGORY PILLS ===== */
+  .cat-scroll{
+    display:flex; gap:22px; padding:18px 18px; overflow-x:auto; background:var(--card);
+    border-bottom:1px solid var(--line);
+  }
+  .cat-item{display:flex; flex-direction:column; align-items:center; gap:8px; cursor:pointer; flex-shrink:0;}
+  .cat-circle{
+    width:62px; height:62px; border-radius:50%; border:2px solid var(--line); position:relative; overflow:hidden;
+    transition:border-color .18s;
+  }
+  .cat-item.active .cat-circle{border-color:var(--gold); box-shadow:0 0 0 2px rgba(183,138,46,0.18);}
+  .cat-item span{font-size:0.76rem; font-weight:500; white-space:nowrap;}
+  .cat-item.active span{color:var(--maroon); font-weight:600;}
+  .cc1{background:repeating-linear-gradient(45deg,#4A1228 0 3px,#EFE0D0 3px 14px);}
+  .cc2{background:repeating-radial-gradient(circle at 30% 30%,#B78A2E 0 3px,#F5EDDD 3px 16px);}
+  .cc3{background:repeating-linear-gradient(90deg,#6B7B4E 0 3px,#F1E9D6 3px 16px);}
+  .cc4{background:repeating-linear-gradient(135deg,#8A3A44 0 3px,#F3E7D8 3px 16px);}
+
+  /* ===== DEALS ROW ===== */
+  .deals-row{
+    display:flex; gap:10px; padding:14px 18px; overflow-x:auto; background:var(--card); align-items:center;
+  }
+  .hot-tag{
+    background:linear-gradient(135deg,var(--maroon),var(--maroon-deep)); color:var(--gold-light);
+    padding:9px 14px; border-radius:4px; font-size:0.74rem; font-weight:700; letter-spacing:0.04em;
+    display:flex; align-items:center; gap:6px; flex-shrink:0; text-transform:uppercase;
+  }
+  .deal-chip{
+    border:1px solid var(--gold); color:var(--maroon); background:#FFFBF2;
+    border-radius:20px; padding:9px 16px; font-size:0.8rem; font-weight:500; white-space:nowrap; flex-shrink:0;
+    cursor:pointer; transition:background .15s;
+  }
+  .deal-chip.active{background:var(--gold); color:#fff; border-color:var(--gold);}
+
+  /* ===== PROMO BANNER ===== */
+  .promo-banner{
+    margin:16px 18px; border-radius:6px; overflow:hidden; position:relative;
+    background:linear-gradient(120deg,#F3E1DD,#F8EEE6);
+    padding:26px 22px; display:flex; align-items:center; justify-content:space-between; gap:16px;
+  }
+  .promo-banner .ribbon{
+    background:var(--maroon); color:var(--gold-light); font-size:0.68rem; text-transform:uppercase;
+    letter-spacing:0.08em; padding:5px 12px; border-radius:20px; display:inline-block; margin-bottom:10px; font-weight:600;
+  }
+  .promo-banner h3{font-size:1.3rem; color:var(--maroon-deep); font-weight:500;}
+  .promo-banner p{font-size:0.8rem; color:var(--muted); margin-top:4px;}
+  .promo-icon{
+    width:70px; height:70px; border-radius:50%; background:var(--card); flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-size:1.6rem; box-shadow:0 4px 14px rgba(74,18,40,0.12);
+  }
+
+  /* ===== PRODUCT GRID ===== */
+  .grid-wrap{padding:6px 18px 40px;}
+  .results-count{font-size:0.82rem; color:var(--muted); margin-bottom:14px;}
+  .product-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px;}
+  @media (min-width:640px){ .product-grid{grid-template-columns:repeat(3,1fr);} }
+  @media (min-width:960px){ .product-grid{grid-template-columns:repeat(4,1fr);} }
+
+  .card{background:var(--card); border-radius:6px; overflow:hidden; border:1px solid var(--line); position:relative;}
+  .card-img{aspect-ratio:3/4; position:relative; overflow:hidden;}
+  .card-img::after{
+    content:attr(data-label); position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    text-align:center; font-size:0.64rem; text-transform:uppercase; letter-spacing:0.06em; color:rgba(0,0,0,0.35); padding:10px;
+  }
+  .card-img img{width:100%; height:100%; object-fit:cover;}
+  .mini-img img, .thumb img{width:100%; height:100%; object-fit:cover; display:block;}
+  .p1 .card-img, .pdp-hero.p1, .mini-img.p1, .thumb.p1, .pdp-color-swatch.p1, .rr-photo.p1, .pdp-gallery-slide.p1, .pdp-gallery-thumb.p1{background:repeating-linear-gradient(90deg,#4A1228 0 3px,#EFE0D0 3px 16px);}
+  .p2 .card-img, .pdp-hero.p2, .mini-img.p2, .thumb.p2, .pdp-color-swatch.p2, .rr-photo.p2, .pdp-gallery-slide.p2, .pdp-gallery-thumb.p2{background:repeating-radial-gradient(circle at 30% 30%,#33081A 0 3px,#F1E7D6 3px 18px);}
+  .p3 .card-img, .pdp-hero.p3, .mini-img.p3, .thumb.p3, .pdp-color-swatch.p3, .rr-photo.p3, .pdp-gallery-slide.p3, .pdp-gallery-thumb.p3{background:repeating-linear-gradient(135deg,#B78A2E 0 3px,#F6EFDF 3px 15px);}
+  .p4 .card-img, .pdp-hero.p4, .mini-img.p4, .thumb.p4, .pdp-color-swatch.p4, .rr-photo.p4, .pdp-gallery-slide.p4, .pdp-gallery-thumb.p4{background:repeating-linear-gradient(0deg,#8A3A44 0 3px,#F3E7D5 3px 20px);}
+  .p5 .card-img, .pdp-hero.p5, .mini-img.p5, .thumb.p5, .pdp-color-swatch.p5, .rr-photo.p5, .pdp-gallery-slide.p5, .pdp-gallery-thumb.p5{background:repeating-radial-gradient(circle at 70% 40%,#6B7B4E 0 3px,#F3EBD3 3px 20px);}
+  .p6 .card-img, .pdp-hero.p6, .mini-img.p6, .thumb.p6, .pdp-color-swatch.p6, .rr-photo.p6, .pdp-gallery-slide.p6, .pdp-gallery-thumb.p6{background:repeating-linear-gradient(60deg,#4A1228 0 3px,#F0E5CE 3px 16px);}
+
+  .stock-ribbon{
+    position:absolute; top:14px; left:-30px; transform:rotate(-45deg); background:var(--maroon); color:var(--gold-light);
+    font-size:0.6rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; padding:4px 34px; z-index:3;
+  }
+  .fav-btn{
+    position:absolute; top:10px; right:10px; width:30px; height:30px; border-radius:50%; background:rgba(255,255,255,0.92);
+    display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:3; border:none; transition:transform .15s;
+  }
+  .fav-btn:hover{transform:scale(1.08);}
+  .fav-btn.active svg{fill:var(--maroon); stroke:var(--maroon);}
+  .card-info{padding:11px 12px 14px;}
+  .card-rating{
+    display:inline-flex; align-items:center; gap:4px; background:var(--green); color:#fff; font-size:0.68rem;
+    font-weight:700; padding:2px 6px; border-radius:3px; margin-bottom:6px;
+  }
+  .card-brand{font-size:0.86rem; font-weight:600;}
+  .card-name{font-size:0.76rem; color:var(--muted); margin-top:2px; line-height:1.35; min-height:2.2em;}
+  .card-cat{font-size:0.7rem; color:var(--gold); font-weight:600; margin-top:4px; text-transform:uppercase; letter-spacing:0.03em;}
+  .price-row{display:flex; align-items:baseline; gap:6px; margin-top:8px; flex-wrap:wrap;}
+  .price-now{font-weight:700; font-size:0.92rem;}
+  .price-was{color:var(--muted); font-size:0.76rem; text-decoration:line-through;}
+  .price-off{color:var(--green); font-size:0.76rem; font-weight:600;}
+  .bag-btn{
+    margin-top:10px; width:100%; padding:8px; border:1px solid var(--maroon); background:#fff; color:var(--maroon);
+    font-size:0.72rem; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; cursor:pointer;
+    border-radius:3px; transition:background .15s, color .15s;
+  }
+  .bag-btn:hover{background:var(--maroon); color:#fff;}
+  .bag-btn.added{background:var(--green); border-color:var(--green); color:#fff;}
+
+  .empty{grid-column:1/-1; text-align:center; padding:60px 20px; color:var(--muted); font-size:0.88rem;}
+
+  /* ===== TRUST FOOTER ===== */
+  .trust-bar{
+    background:var(--maroon); color:var(--gold-light); display:flex; justify-content:space-around; flex-wrap:wrap;
+    padding:16px 12px; font-size:0.72rem; text-align:center; gap:10px;
+  }
+  .trust-bar div{display:flex; flex-direction:column; align-items:center; gap:5px; max-width:100px;}
+
+  /* ===== PRODUCT DETAIL PAGE ===== */
+  #view-pdp{display:none;}
+  .pdp-gallery{position:relative; aspect-ratio:4/5; overflow:hidden; background:#000;}
+  .pdp-gallery-track{display:flex; height:100%; transition:transform .3s ease;}
+  .pdp-gallery-slide{min-width:100%; height:100%; position:relative; overflow:hidden;}
+  .pdp-gallery-slide img{width:100%; height:100%; object-fit:cover;}
+  .pdp-gallery-slide.placeholder::after{
+    content:attr(data-label); position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    text-align:center; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:rgba(0,0,0,0.4); padding:16px;
+  }
+  .pdp-gallery-dots{
+    position:absolute; top:12px; left:50%; transform:translateX(-50%); display:flex; gap:5px; z-index:5;
+  }
+  .pdp-gallery-dots .seg{
+    width:26px; height:3px; border-radius:2px; background:rgba(255,255,255,0.4); cursor:pointer; transition:background .15s;
+  }
+  .pdp-gallery-dots .seg.active{background:#fff;}
+  .pdp-gallery-tap{position:absolute; top:0; bottom:0; width:35%; z-index:4; cursor:pointer;}
+  .pdp-gallery-tap.left{left:0;}
+  .pdp-gallery-tap.right{right:0;}
+  .pdp-gallery-thumbs{display:flex; gap:8px; padding:12px 18px; overflow-x:auto; background:var(--card); border-bottom:1px solid var(--line);}
+  .pdp-gallery-thumb{
+    width:52px; height:65px; border-radius:4px; flex-shrink:0; cursor:pointer; border:2px solid transparent; overflow:hidden; position:relative;
+  }
+  .pdp-gallery-thumb.active{border-color:var(--maroon);}
+  .pdp-gallery-thumb img{width:100%; height:100%; object-fit:cover;}
+  .pdp-hero{aspect-ratio:4/5; position:relative; overflow:hidden;}
+  .pdp-hero::after{
+    content:attr(data-label); position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    text-align:center; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:rgba(0,0,0,0.35); padding:16px;
+  }
+  .pdp-rating-badge{
+    position:absolute; bottom:16px; right:16px; background:rgba(36,16,20,0.82); color:#fff; font-size:0.8rem;
+    padding:6px 12px; border-radius:20px; display:flex; align-items:center; gap:6px; z-index:3;
+  }
+  .pdp-actions{display:flex; gap:10px; padding:14px 18px; background:var(--card); border-bottom:1px solid var(--line);}
+  .pdp-action-btn{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:8px; padding:11px; border-radius:6px;
+    border:1px solid var(--line); background:#fff; font-size:0.82rem; cursor:pointer; transition:border-color .15s, color .15s;
+  }
+  .pdp-action-btn.wish.active{border-color:var(--maroon); color:var(--maroon);}
+  .pdp-action-btn.wish.active svg{fill:var(--maroon); stroke:var(--maroon);}
+
+  .pdp-body{padding:20px 18px 0;}
+  .pdp-brand{font-size:1.1rem; font-weight:600;}
+  .pdp-name{font-size:0.95rem; color:var(--muted); margin-top:2px;}
+  .pdp-price-row{display:flex; align-items:baseline; gap:10px; margin-top:14px; flex-wrap:wrap;}
+  .pdp-price-now{font-size:1.4rem; font-weight:700;}
+  .pdp-price-was{color:var(--muted); font-size:0.9rem; text-decoration:line-through;}
+  .pdp-price-off{color:var(--green); font-size:0.9rem; font-weight:600;}
+
+  .mega-deal{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; background:#FFFBF2;
+    border:1px solid var(--gold); border-radius:6px; padding:12px 14px; margin-top:16px;
+  }
+  .mega-deal .label{font-size:0.78rem; font-weight:700; color:var(--maroon);}
+  .mega-deal .tag{background:var(--green); color:#fff; font-size:0.72rem; font-weight:700; padding:5px 10px; border-radius:4px;}
+
+  .pdp-section-title{font-size:0.78rem; text-transform:uppercase; letter-spacing:0.08em; font-weight:700; color:var(--ink); margin:22px 0 12px;}
+  .pdp-colors{display:flex; gap:12px; flex-wrap:wrap;}
+  .pdp-color-swatch{
+    width:56px; border-radius:4px; overflow:hidden; border:2px solid transparent; cursor:pointer; aspect-ratio:3/4;
+  }
+  .pdp-color-swatch.active{border-color:var(--maroon);}
+  .pdp-sizes{display:flex; gap:9px; flex-wrap:wrap;}
+  .pdp-size-chip{
+    min-width:46px; padding:11px 8px; text-align:center; border:1px solid var(--line); border-radius:6px;
+    font-size:0.86rem; font-weight:600; cursor:pointer; transition:border-color .15s, background .15s, color .15s;
+  }
+  .pdp-size-chip.active{background:var(--maroon); border-color:var(--maroon); color:#fff;}
+  .pdp-size-chip.oos{opacity:0.35; text-decoration:line-through; cursor:not-allowed;}
+
+  .pdp-cta-row{display:flex; gap:12px; margin:20px 0;}
+  .pdp-buy, .pdp-addbag{
+    flex:1; padding:14px; border-radius:6px; font-weight:700; font-size:0.9rem; cursor:pointer; text-align:center;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+  }
+  .pdp-buy{border:1px solid var(--maroon); background:#fff; color:var(--maroon);}
+  .pdp-buy:hover{background:#FFF6F2;}
+  .pdp-addbag{border:none; background:var(--maroon); color:#fff;}
+  .pdp-addbag:hover{background:var(--maroon-deep);}
+  .pdp-addbag.added{background:var(--green);}
+
+  .pdp-desc{font-size:0.86rem; color:var(--ink); line-height:1.6; opacity:0.85;}
+  .pdp-details-table{margin-top:10px; font-size:0.84rem;}
+  .pdp-details-table div{display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--line);}
+  .pdp-details-table span:first-child{color:var(--muted);}
+
+  .horiz-scroll{display:flex; gap:14px; overflow-x:auto; padding-bottom:6px;}
+  .mini-card{width:150px; flex-shrink:0; background:var(--card); border:1px solid var(--line); border-radius:6px; overflow:hidden; cursor:pointer;}
+  .mini-card .mini-img{aspect-ratio:3/4; position:relative;}
+  .mini-card .mini-img::after{
+    content:attr(data-label); position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    text-align:center; font-size:0.6rem; color:rgba(0,0,0,0.35); padding:8px; text-transform:uppercase;
+  }
+  .mini-info{padding:9px 10px 12px;}
+  .mini-rating{font-size:0.68rem; background:var(--green); color:#fff; padding:2px 5px; border-radius:3px; display:inline-block; margin-bottom:5px;}
+  .mini-name{font-size:0.76rem; font-weight:600; line-height:1.3; min-height:2em;}
+  .mini-price{font-size:0.8rem; margin-top:6px;}
+  .mini-price .now{font-weight:700;}
+  .mini-price .was{color:var(--muted); text-decoration:line-through; font-size:0.72rem; margin-left:4px;}
+  .mini-off{color:var(--green); font-size:0.72rem; font-weight:600; margin-left:4px;}
+  .mini-addbag{
+    margin-top:8px; width:100%; padding:7px; border:1px solid var(--maroon); background:#fff; color:var(--maroon);
+    font-size:0.68rem; font-weight:700; text-transform:uppercase; border-radius:3px; cursor:pointer;
+  }
+  .mini-addbag.added{background:var(--green); border-color:var(--green); color:#fff;}
+
+  .rr-summary{display:flex; align-items:center; gap:14px; margin-bottom:14px;}
+  .rr-score{background:var(--green); color:#fff; font-weight:700; font-size:1.2rem; padding:8px 14px; border-radius:6px; display:flex; align-items:center; gap:4px;}
+  .rr-counts{font-size:0.82rem; color:var(--muted);}
+  .rr-photos{display:flex; gap:8px; overflow-x:auto; margin-bottom:16px;}
+  .rr-photo{width:70px; height:70px; border-radius:6px; flex-shrink:0; position:relative; overflow:hidden;}
+  .rr-photo.more{display:flex; align-items:center; justify-content:center; background:var(--maroon); color:#fff; font-size:0.78rem; font-weight:700;}
+  .review-card{border:1px solid var(--line); border-radius:6px; padding:14px; margin-bottom:12px;}
+  .review-top{display:flex; align-items:center; gap:10px; margin-bottom:8px;}
+  .review-star{background:var(--green); color:#fff; font-size:0.72rem; font-weight:700; padding:2px 7px; border-radius:3px;}
+  .review-date{font-size:0.76rem; color:var(--muted);}
+  .review-text{font-size:0.84rem; line-height:1.5;}
+  .review-text .readmore{color:var(--maroon); font-weight:600; cursor:pointer;}
+
+  .ymal-tabs{display:flex; gap:10px; margin-bottom:16px;}
+  .ymal-tab{padding:9px 18px; border-radius:20px; border:1px solid var(--line); font-size:0.82rem; cursor:pointer;}
+  .ymal-tab.active{background:var(--maroon); border-color:var(--maroon); color:#fff;}
+
+  /* ===== BAG ITEM (thumbnail + qty stepper) ===== */
+  .bag-item-row{display:flex; gap:12px; padding:14px 0; border-bottom:1px solid var(--line);}
+  .bag-item-row .thumb{width:64px; height:80px; border-radius:4px; flex-shrink:0;}
+  .bag-item-meta{flex:1;}
+  .bag-item-meta .nm{font-size:0.86rem; font-weight:600;}
+  .bag-item-meta .sz{font-size:0.76rem; color:var(--muted); margin-top:3px;}
+  .bag-item-meta .pr{font-size:0.86rem; color:var(--maroon); font-weight:700; margin-top:6px;}
+  .qty-stepper{display:flex; align-items:center; gap:10px; margin-top:8px;}
+  .qty-stepper button{
+    width:24px; height:24px; border:1px solid var(--line); background:#fff; border-radius:3px; cursor:pointer; font-weight:700;
+  }
+  .qty-stepper span{font-size:0.86rem; min-width:16px; text-align:center;}
+  .bag-item-meta .remove{font-size:0.74rem; color:var(--muted); text-decoration:underline; cursor:pointer; margin-top:8px; display:inline-block;}
+  .shipping-note{font-size:0.78rem; color:var(--green); margin-bottom:10px; padding:8px 10px; background:#EFF8F2; border-radius:4px;}
+  .shipping-note.pending{color:var(--maroon); background:#FFF6F2;}
+  .drawer-line{display:flex; justify-content:space-between; font-size:0.86rem; margin-bottom:8px; color:var(--muted);}
+  .drawer-line.grand{font-size:1rem; font-weight:700; color:var(--ink); margin-top:10px;}
+
+  /* ===== WISHLIST DRAWER ===== */
+  .wish-item-row{display:flex; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); align-items:center;}
+  .wish-item-row .thumb{width:60px; height:76px; border-radius:4px; flex-shrink:0;}
+  .wish-item-meta{flex:1;}
+  .wish-item-meta .nm{font-size:0.84rem; font-weight:600;}
+  .wish-item-meta .pr{font-size:0.84rem; color:var(--maroon); font-weight:700; margin-top:5px;}
+  .wish-item-actions{display:flex; gap:12px; margin-top:8px;}
+  .wish-item-actions span{font-size:0.72rem; text-decoration:underline; cursor:pointer; color:var(--muted);}
+  .wish-item-actions span.move{color:var(--maroon); font-weight:600;}
+
+  /* ===== ADDRESS ===== */
+  .addr-card{border:1px solid var(--line); border-radius:6px; padding:14px; margin-bottom:12px; cursor:pointer; position:relative;}
+  .addr-card.selected{border-color:var(--maroon); background:#FFF8F4;}
+  .addr-card .nm{font-size:0.9rem; font-weight:700;}
+  .addr-card .ln{font-size:0.82rem; color:var(--muted); margin-top:4px; line-height:1.5;}
+  .addr-radio{
+    position:absolute; top:14px; right:14px; width:18px; height:18px; border-radius:50%; border:2px solid var(--line);
+  }
+  .addr-card.selected .addr-radio{border-color:var(--maroon);}
+  .addr-card.selected .addr-radio::after{
+    content:''; display:block; width:9px; height:9px; background:var(--maroon); border-radius:50%; margin:2.5px;
+  }
+  .addr-add-btn{
+    width:100%; padding:12px; border:1px dashed var(--maroon); background:#fff; color:var(--maroon); border-radius:6px;
+    font-weight:600; font-size:0.86rem; cursor:pointer; margin-bottom:16px;
+  }
+  .addr-form{border:1px solid var(--line); border-radius:6px; padding:16px; margin-bottom:16px; background:#FBF7F0;}
+  .addr-form input{
+    width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:4px; font-size:0.85rem; margin-bottom:10px;
+    font-family:'Jost', sans-serif; outline:none;
+  }
+  .addr-form input:focus{border-color:var(--maroon);}
+  .addr-form-row{display:flex; gap:10px;}
+  .addr-form-row input{flex:1;}
+
+  /* ===== CHECKOUT VIEW ===== */
+  #view-checkout{display:none; padding:0 18px 40px;}
+  .checkout-head{
+    display:flex; align-items:center; gap:14px; padding:16px 0; border-bottom:1px solid var(--line); margin-bottom:20px;
+  }
+  .checkout-head button{background:none; border:none; cursor:pointer; font-size:1.1rem;}
+  .checkout-head h2{font-size:1.1rem; font-weight:600;}
+  .checkout-summary-item{display:flex; gap:12px; padding:10px 0; border-bottom:1px solid var(--line);}
+  .checkout-summary-item .thumb{width:52px; height:66px; border-radius:4px; flex-shrink:0;}
+  .checkout-summary-item .meta{flex:1; font-size:0.82rem;}
+  .checkout-summary-item .meta .nm{font-weight:600;}
+  .checkout-place-btn{
+    width:100%; padding:15px; background:var(--maroon); color:#fff; border:none; border-radius:6px;
+    font-weight:700; font-size:0.92rem; cursor:pointer; margin-top:20px;
+  }
+  .checkout-place-btn:disabled{opacity:0.5; cursor:not-allowed;}
+  .checkout-place-btn:hover:not(:disabled){background:var(--maroon-deep);}
+  .order-success{text-align:center; padding:60px 20px;}
+  .order-success .tick{
+    width:70px; height:70px; border-radius:50%; background:var(--green); color:#fff; display:flex; align-items:center;
+    justify-content:center; font-size:2rem; margin:0 auto 20px;
+  }
+  .order-success h2{font-size:1.3rem; margin-bottom:8px;}
+  .order-success p{color:var(--muted); font-size:0.88rem; margin-bottom:6px;}
+  .order-success .continue-btn{
+    margin-top:24px; padding:13px 28px; background:var(--maroon); color:#fff; border:none; border-radius:6px;
+    font-weight:600; cursor:pointer;
+  }
+
+  /* ===== REVIEW FORM ===== */
+  .write-review-btn{
+    border:1px solid var(--maroon); color:var(--maroon); background:#fff; padding:9px 16px; border-radius:5px;
+    font-size:0.8rem; font-weight:600; cursor:pointer; margin-bottom:16px;
+  }
+  .review-form{border:1px solid var(--line); border-radius:6px; padding:16px; margin-bottom:16px; background:#FBF7F0; display:none;}
+  .review-form.open{display:block;}
+  .star-picker{display:flex; gap:6px; margin-bottom:12px;}
+  .star-picker span{font-size:1.5rem; cursor:pointer; color:var(--line);}
+  .star-picker span.filled{color:var(--gold);}
+  .review-form textarea{
+    width:100%; min-height:70px; padding:10px 12px; border:1px solid var(--line); border-radius:4px;
+    font-family:'Jost', sans-serif; font-size:0.85rem; resize:vertical; margin-bottom:10px; outline:none;
+  }
+  .review-form textarea:focus{border-color:var(--maroon);}
+  .review-submit{
+    background:var(--maroon); color:#fff; border:none; padding:10px 20px; border-radius:5px; font-weight:600;
+    font-size:0.82rem; cursor:pointer;
+  }
+
+  /* ===== TOAST ===== */
+  .toast{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px); z-index:200;
+    background:var(--ink); color:#fff; padding:13px 22px; border-radius:30px; font-size:0.86rem;
+    opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; max-width:88vw; text-align:center;
+  }
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
+
+  /* ===== FORMS (address / review) ===== */
+  .form-field{margin-bottom:14px;}
+  .form-field label{display:block; font-size:0.78rem; color:var(--muted); margin-bottom:6px; font-weight:500;}
+  .form-field input, .form-field textarea{
+    width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:5px; font-size:0.88rem;
+    font-family:'Jost',sans-serif; outline:none; background:#fff; color:var(--ink);
+  }
+  .form-field input:focus, .form-field textarea:focus{border-color:var(--maroon);}
+  .form-row2{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  .form-submit{
+    width:100%; background:var(--maroon); color:#fff; border:none; padding:13px; border-radius:5px;
+    font-weight:600; font-size:0.88rem; cursor:pointer; margin-top:4px;
+  }
+  .form-submit:hover{background:var(--maroon-deep);}
+  .link-btn{color:var(--maroon); font-size:0.86rem; font-weight:600; cursor:pointer; text-decoration:underline;}
+
+  .addr-card{border:1px solid var(--line); border-radius:6px; padding:14px; margin-bottom:12px; position:relative; cursor:pointer;}
+  .addr-card.selected{border-color:var(--maroon); background:#FFF8F5;}
+  .addr-card .addr-name{font-weight:600; font-size:0.9rem;}
+  .addr-card .addr-text{font-size:0.82rem; color:var(--muted); margin-top:4px; line-height:1.5;}
+  .addr-card .addr-tag{
+    display:inline-block; font-size:0.66rem; text-transform:uppercase; letter-spacing:0.04em; font-weight:700;
+    color:var(--maroon); border:1px solid var(--maroon); border-radius:3px; padding:2px 7px; margin-bottom:6px;
+  }
+  .addr-remove{position:absolute; top:12px; right:12px; font-size:0.76rem; color:var(--muted); text-decoration:underline; cursor:pointer;}
+
+  .star-picker{display:flex; gap:6px; font-size:1.6rem; cursor:pointer; margin-bottom:6px;}
+  .star-picker span{color:var(--line); transition:color .15s;}
+  .star-picker span.filled{color:var(--gold);}
+
+  .checkout-line{display:flex; justify-content:space-between; font-size:0.86rem; padding:8px 0; color:var(--muted);}
+  .checkout-line.total{color:var(--ink); font-weight:700; font-size:1rem; border-top:1px solid var(--line); margin-top:6px; padding-top:14px;}
+  .free-ship-tag{color:var(--green); font-weight:600;}
+
+  .confirm-screen{text-align:center; padding:50px 20px;}
+  .confirm-screen .tick{
+    width:64px; height:64px; border-radius:50%; background:var(--green); color:#fff; font-size:1.8rem;
+    display:flex; align-items:center; justify-content:center; margin:0 auto 18px;
+  }
+
+  /* ===== SIDE DRAWER (Bag / Profile) ===== */
+  .overlay{
+    position:fixed; inset:0; background:rgba(36,16,20,0.5); z-index:100; opacity:0; pointer-events:none; transition:opacity .2s;
+  }
+  .overlay.open{opacity:1; pointer-events:auto;}
+  .drawer{
+    position:fixed; top:0; right:0; height:100%; width:min(380px,88vw); background:#fff; z-index:101;
+    transform:translateX(100%); transition:transform .25s ease; display:flex; flex-direction:column;
+  }
+  .drawer.open{transform:translateX(0);}
+  .drawer-head{
+    padding:20px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center;
+    background:var(--maroon); color:#fff;
+  }
+  .drawer-head h3{font-size:1.1rem; font-weight:500;}
+  .drawer-close{background:none; border:none; color:#fff; font-size:1.3rem; cursor:pointer; line-height:1;}
+  .drawer-body{flex:1; overflow-y:auto; padding:18px 20px;}
+  .drawer-empty{text-align:center; color:var(--muted); font-size:0.86rem; padding:60px 10px;}
+  .drawer-item{display:flex; gap:12px; padding:12px 0; border-bottom:1px solid var(--line);}
+  .drawer-item .thumb{width:56px; height:70px; border-radius:4px; flex-shrink:0;}
+  .drawer-item .meta{flex:1;}
+  .drawer-item .meta .name{font-size:0.86rem; font-weight:500;}
+  .drawer-item .meta .price{font-size:0.82rem; color:var(--maroon); font-weight:600; margin-top:4px;}
+  .drawer-item .remove{font-size:0.74rem; color:var(--muted); cursor:pointer; margin-top:6px; text-decoration:underline;}
+  .drawer-footer{border-top:1px solid var(--line); padding:18px 20px;}
+  .drawer-total{display:flex; justify-content:space-between; font-size:0.95rem; font-weight:600; margin-bottom:14px;}
+  .drawer-cta{
+    width:100%; background:var(--maroon); color:#fff; border:none; padding:14px; border-radius:4px;
+    font-weight:600; font-size:0.9rem; cursor:pointer;
+  }
+  .drawer-cta:hover{background:var(--maroon-deep);}
+
+  .profile-avatar{
+    width:80px; height:80px; border-radius:50%; background:var(--ivory); overflow:hidden;
+    display:flex; align-items:center; justify-content:center; margin:8px auto 14px; border:2px solid var(--gold-light);
+  }
+  .profile-avatar img{width:100%; height:100%; object-fit:cover; object-position:top;}
+  .profile-name{text-align:center; font-weight:600; font-size:1rem;}
+  .profile-sub{text-align:center; font-size:0.8rem; color:var(--muted); margin-top:2px; margin-bottom:22px;}
+  .profile-menu li{
+    padding:13px 4px; border-bottom:1px solid var(--line); font-size:0.9rem; cursor:pointer; display:flex;
+    justify-content:space-between; align-items:center;
+  }
+  .profile-menu li:hover{color:var(--maroon);}
+</style>
+</head>
+<body>
+
+
+<div class="app">
+
+  <header>
+    <div class="header-row">
+      <div class="header-left">
+        <button class="icon-btn" aria-label="Back" onclick="headerBack()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Search" onclick="toggleSearch()">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+      <div class="logo">
+        <img src="images/logo-emblem.png" alt="Dazzlers Couture">
+        <div class="wordmark"><span class="main">Dazzlers</span><span class="sub">Couture</span></div>
+      </div>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Profile" onclick="openDrawer('profile')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Wishlist" onclick="openDrawer('wish')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span class="badge" id="wishBadge" style="display:none">0</span>
+        </button>
+        <button class="icon-btn" aria-label="Bag" onclick="openDrawer('bag')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="badge" id="bagBadge" style="display:none">0</span>
+        </button>
+      </div>
+    </div>
+    <div id="searchBar" style="display:none; padding:0 18px 14px;">
+      <input id="searchInput" type="text" placeholder="Search kurta sets..." oninput="applySearch(this.value)"
+        style="width:100%; padding:10px 14px; border-radius:20px; border:none; font-size:0.86rem; outline:none;">
+    </div>
+  </header>
+
+  <div id="view-listing">
+  <div class="breadcrumb">
+    <a href="#">Home</a><span class="sep">/</span><span class="current">Kurta Set For Women</span>
+  </div>
+
+  <div class="tool-bar">
+    <button class="tool-btn" id="sortToggle" onclick="togglePanel('sort')">Sort By <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+    <button class="tool-btn" id="filterToggle" onclick="togglePanel('filter')">Filter <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+    <button class="tool-btn" id="sizeToggle" onclick="togglePanel('size')">Size <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+  </div>
+
+  <div class="tool-panel" id="panel-sort">
+    <div class="panel-title">Sort By</div>
+    <div class="panel-row" id="sortOptions">
+      <div class="pill-option active" data-sort="popularity">Popularity</div>
+      <div class="pill-option" data-sort="new">What's New</div>
+      <div class="pill-option" data-sort="price-low">Price: Low to High</div>
+      <div class="pill-option" data-sort="price-high">Price: High to Low</div>
+      <div class="pill-option" data-sort="discount">Better Discount</div>
+    </div>
+  </div>
+
+  <div class="tool-panel" id="panel-filter">
+    <div class="panel-title">Price Range</div>
+    <div class="panel-row" id="priceOptions">
+      <div class="pill-option" data-price="0-1500">Under ₹1,500</div>
+      <div class="pill-option" data-price="1500-2500">₹1,500–₹2,500</div>
+      <div class="pill-option" data-price="2500-3500">₹2,500–₹3,500</div>
+      <div class="pill-option" data-price="3500-9999">Above ₹3,500</div>
+    </div>
+    <div class="panel-title">Print</div>
+    <div class="panel-row" id="printOptions">
+      <div class="pill-option" data-print="Ajrakh">Ajrakh</div>
+      <div class="pill-option" data-print="Bandhani">Bandhani</div>
+      <div class="pill-option" data-print="Floral">Floral</div>
+      <div class="pill-option" data-print="Solid">Solid</div>
+      <div class="pill-option" data-print="Anarkali">Anarkali</div>
+    </div>
+    <button class="panel-apply" onclick="closePanels()">Apply Filters</button>
+  </div>
+
+  <div class="tool-panel" id="panel-size">
+    <div class="panel-title">Select Size</div>
+    <div class="panel-row" id="sizeOptions">
+      <div class="pill-option" data-size="XS">XS</div>
+      <div class="pill-option" data-size="S">S</div>
+      <div class="pill-option" data-size="M">M</div>
+      <div class="pill-option" data-size="L">L</div>
+      <div class="pill-option" data-size="XL">XL</div>
+      <div class="pill-option" data-size="2XL">2XL</div>
+      <div class="pill-option" data-size="3XL">3XL</div>
+      <div class="pill-option" data-size="4XL">4XL</div>
+      <div class="pill-option" data-size="5XL">5XL</div>
+      <div class="pill-option" data-size="6XL">6XL</div>
+      <div class="pill-option" data-size="7XL">7XL</div>
+      <div class="pill-option" data-size="8XL">8XL</div>
+      <div class="pill-option" data-size="9XL">9XL</div>
+      <div class="pill-option" data-size="10XL">10XL</div>
+    </div>
+    <button class="panel-apply" onclick="closePanels()">Apply</button>
+  </div>
+
+  <div class="cat-scroll" id="catScroll">
+    <div class="cat-item active" data-cat="all"><div class="cat-circle cc1"></div><span>All</span></div>
+    <div class="cat-item" data-cat="3pc"><div class="cat-circle cc2"></div><span>3 Pc Set</span></div>
+    <div class="cat-item" data-cat="2pc"><div class="cat-circle cc3"></div><span>2 Pc Set</span></div>
+    <div class="cat-item" data-cat="coord"><div class="cat-circle cc4"></div><span>Co-ord Set</span></div>
+    <div class="cat-item" data-cat="anarkali"><div class="cat-circle cc1"></div><span>Anarkali</span></div>
+  </div>
+
+  <div class="deals-row">
+    <div class="hot-tag">🔥 Hot Deals</div>
+    <div class="deal-chip" data-deal="under1500">Under ₹1,500</div>
+    <div class="deal-chip" data-deal="over50">50% Off+</div>
+  </div>
+
+  <div class="promo-banner">
+    <div>
+      <span class="ribbon">New Customer Offer</span>
+      <h3>Complimentary Silk Pouch</h3>
+      <p>On your first order above ₹1,999</p>
+    </div>
+    <div class="promo-icon">🎁</div>
+  </div>
+
+  <div class="grid-wrap">
+    <div class="results-count" id="resultCount">18 pieces</div>
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+
+  </div><!-- /view-listing -->
+
+  <div id="view-pdp">
+    <div class="pdp-gallery" id="pdpGallery">
+      <div class="pdp-gallery-dots" id="pdpGalleryDots"></div>
+      <div class="pdp-rating-badge" id="pdpRatingBadge">★ 4.5 · 1.2K</div>
+      <div class="pdp-gallery-tap left" onclick="galleryPrev()"></div>
+      <div class="pdp-gallery-tap right" onclick="galleryNext()"></div>
+      <div class="pdp-gallery-track" id="pdpGalleryTrack"></div>
+    </div>
+    <div class="pdp-gallery-thumbs" id="pdpGalleryThumbs"></div>
+    <div class="pdp-actions">
+      <button class="pdp-action-btn wish" id="pdpWishBtn" onclick="pdpToggleWishlist()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        Wishlist
+      </button>
+      <button class="pdp-action-btn" onclick="pdpShare()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg>
+        Share
+      </button>
+    </div>
+
+    <div class="pdp-body">
+      <div class="pdp-brand" id="pdpBrand"></div>
+      <div class="pdp-name" id="pdpName"></div>
+      <div class="pdp-price-row">
+        <span class="pdp-price-now" id="pdpPriceNow"></span>
+        <span class="pdp-price-was" id="pdpPriceWas"></span>
+        <span class="pdp-price-off" id="pdpPriceOff"></span>
+      </div>
+
+      <div class="mega-deal">
+        <span class="label" id="pdpMegaDeal"></span>
+        <span class="tag" id="pdpExtraOff"></span>
+      </div>
+
+      <div class="pdp-section-title">Colour</div>
+      <div class="pdp-colors" id="pdpColors"></div>
+
+      <div class="pdp-section-title" style="display:flex; justify-content:space-between; align-items:center;">
+        <span>Select Size</span>
+        <span style="color:var(--maroon); text-transform:none; letter-spacing:0; font-weight:600; cursor:pointer;" onclick="toast('Full size chart: bust, waist, hip & length measurements for every size.')">Size Chart ›</span>
+      </div>
+      <div class="pdp-sizes" id="pdpSizes"></div>
+      <div id="pdpSizeWarning" style="display:none; color:var(--maroon); font-size:0.78rem; margin-top:8px;">Please select a size to continue.</div>
+
+      <div class="pdp-cta-row">
+        <button class="pdp-buy" onclick="pdpBuyNow()">Buy Now</button>
+        <button class="pdp-addbag" id="pdpAddBagBtn" onclick="pdpAddToBag()">Add to Bag</button>
+      </div>
+
+      <div class="pdp-section-title">Product Details</div>
+      <p class="pdp-desc" id="pdpDesc"></p>
+      <div class="pdp-details-table" id="pdpDetailsTable"></div>
+
+      <div class="pdp-section-title">Similar Products</div>
+      <div class="horiz-scroll" id="pdpSimilar"></div>
+
+      <div class="pdp-section-title">Ratings &amp; Reviews</div>
+      <div class="rr-summary">
+        <div class="rr-score" id="pdpRRScore"></div>
+        <div class="rr-counts" id="pdpRRCounts"></div>
+      </div>
+      <div class="rr-photos" id="pdpRRPhotos"></div>
+      <div id="pdpReviews"></div>
+      <div id="reviewFormToggle" class="link-btn" onclick="showReviewForm()">+ Write a Review</div>
+      <div id="reviewForm" style="display:none; border:1px solid var(--line); border-radius:6px; padding:16px; margin-top:12px;">
+        <div class="form-field"><label>Your Rating</label>
+          <div class="star-picker" id="starPicker">
+            <span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span>
+          </div>
+        </div>
+        <div class="form-field"><label>Your Name</label><input id="reviewName" type="text" placeholder="e.g. Sarveshwar"></div>
+        <div class="form-field"><label>Your Review</label><textarea id="reviewText" rows="3" placeholder="Tell others about the fit, fabric, and print..."></textarea></div>
+        <button class="form-submit" onclick="submitReview()">Submit Review</button>
+      </div>
+
+      <div class="pdp-section-title">Products You May Like</div>
+      <div class="ymal-tabs" id="ymalTabs">
+        <div class="ymal-tab active" data-tab="all">All</div>
+        <div class="ymal-tab" data-tab="similar">Similar</div>
+        <div class="ymal-tab" data-tab="fav">Your Next Favourites</div>
+      </div>
+      <div class="product-grid" id="pdpYmalGrid" style="margin-bottom:30px;"></div>
+    </div>
+  </div><!-- /view-pdp -->
+
+</div>
+
+<div class="overlay" id="overlay" onclick="closeDrawers()"></div>
+
+<div class="drawer" id="bagDrawer">
+  <div class="drawer-head"><h3>Your Bag</h3><button class="drawer-close" onclick="closeDrawers()">✕</button></div>
+  <div class="drawer-body" id="bagBody"></div>
+  <div class="drawer-footer" id="bagFooter" style="display:none">
+    <div class="drawer-total"><span>Total</span><span id="bagTotal">₹0</span></div>
+    <button class="drawer-cta" onclick="startCheckout()">Checkout</button>
+  </div>
+</div>
+
+<div class="drawer" id="wishDrawer">
+  <div class="drawer-head"><h3>Your Wishlist</h3><button class="drawer-close" onclick="closeDrawers()">✕</button></div>
+  <div class="drawer-body" id="wishBody"></div>
+</div>
+
+<div class="drawer" id="addressDrawer">
+  <div class="drawer-head"><h3>Saved Addresses</h3><button class="drawer-close" onclick="closeDrawers()">✕</button></div>
+  <div class="drawer-body">
+    <div id="addressList"></div>
+    <div id="addAddressForm" style="display:none; margin-top:16px; border-top:1px solid var(--line); padding-top:16px;">
+      <div class="form-field"><label>Full Name</label><input id="addrName" type="text" placeholder="e.g. Sarveshwar Reddy"></div>
+      <div class="form-field"><label>Phone Number</label><input id="addrPhone" type="tel" placeholder="10-digit mobile number"></div>
+      <div class="form-field"><label>Address</label><textarea id="addrLine" rows="2" placeholder="House no, street, area"></textarea></div>
+      <div class="form-row2">
+        <div class="form-field"><label>City</label><input id="addrCity" type="text" placeholder="City"></div>
+        <div class="form-field"><label>Pincode</label><input id="addrPin" type="text" placeholder="Pincode"></div>
+      </div>
+      <button class="form-submit" onclick="saveAddress()">Save Address</button>
+    </div>
+    <div id="addAddressToggle" class="link-btn" style="margin-top:10px; display:block;" onclick="showAddAddressForm()">+ Add New Address</div>
+  </div>
+</div>
+
+<div class="drawer" id="checkoutDrawer">
+  <div class="drawer-head"><h3 id="checkoutHeadTitle">Checkout</h3><button class="drawer-close" onclick="closeDrawers()">✕</button></div>
+  <div class="drawer-body" id="checkoutBody"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="drawer" id="profileDrawer">
+  <div class="drawer-head"><h3>Account</h3><button class="drawer-close" onclick="closeDrawers()">✕</button></div>
+  <div class="drawer-body">
+    <div class="profile-avatar"><img src="images/logo-full.png" alt="Dazzlers Couture"></div>
+    <div class="profile-name">Guest User</div>
+    <div class="profile-sub">Sign in to track orders & save your details</div>
+    <ul class="profile-menu">
+      <li onclick="toast('Sign-in flow goes here — plug in your auth provider.')">Sign In / Register <span>›</span></li>
+      <li onclick="toast('No orders yet. Your placed orders will show up here.')">My Orders <span>›</span></li>
+      <li onclick="openDrawer('wish')">My Wishlist <span id="profileWishCount">(0)</span></li>
+      <li onclick="openDrawer('address')">Saved Addresses <span>›</span></li>
+      <li onclick="toast('Support chat goes here — connect Intercom, Zendesk, or WhatsApp Business.')">Help & Support <span>›</span></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+const products = [
+  {id:1, brand:'Dazzlers Couture', name:'Ajrakh Hand-Block A-line Kurta Set', price:2499, mrp:4999, print:'Ajrakh', cat:'3pc', class:'p1', rating:4.7, ratings:6200, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true},
+  {id:2, brand:'Dazzlers Couture', name:'Placement Print Straight Kurta Set', price:799, mrp:1599, print:'Solid', cat:'2pc', class:'p2', rating:4.7, ratings:4400, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'], stock:true},
+  {id:3, brand:'Dazzlers Couture', name:'Bandhani 3-Piece Occasion Set', price:3199, mrp:4299, print:'Bandhani', cat:'3pc', class:'p3', rating:4.5, ratings:1204, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL'], stock:false},
+  {id:4, brand:'Dazzlers Couture', name:'Anarkali Silk-Cotton Kurta Set', price:3499, mrp:4999, print:'Anarkali', cat:'anarkali', class:'p4', rating:4.4, ratings:980, sizes:['XS','S','M','L','XL','2XL','3XL'], stock:true},
+  {id:5, brand:'Dazzlers Couture', name:'Co-ord Floral Kurti & Palazzo Set', price:2199, mrp:2999, print:'Floral', cat:'coord', class:'p5', rating:4.2, ratings:540, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL'], stock:true},
+  {id:6, brand:'Dazzlers Couture', name:'Geometric Block Print Occasion Set', price:3899, mrp:5299, print:'Solid', cat:'3pc', class:'p6', rating:4.6, ratings:1502, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true},
+  {id:7, brand:'Dazzlers Couture', name:'Bandhani Festive Anarkali Set', price:3299, mrp:4599, print:'Bandhani', cat:'anarkali', class:'p3', rating:4.0, ratings:221, sizes:['S','M','L','XL','2XL','3XL'], stock:false},
+  {id:8, brand:'Dazzlers Couture', name:'Ajrakh Daily Wear Co-ord Set', price:1399, mrp:2499, print:'Ajrakh', cat:'coord', class:'p1', rating:4.3, ratings:670, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'], stock:true},
+  {id:9, brand:'Dazzlers Couture', name:'Floral A-line 2-Piece Kurta Set', price:1399, mrp:3199, print:'Floral', cat:'2pc', class:'p5', rating:4.2, ratings:410, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL'], stock:true},
+  {id:10, brand:'Dazzlers Couture', name:'Solid Palazzo 2-Piece Set', price:1099, mrp:2699, print:'Solid', cat:'2pc', class:'p4', rating:4.1, ratings:305, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL'], stock:true},
+  {id:11, brand:'Dazzlers Couture', name:'Geometric Block Co-ord Set', price:2999, mrp:3999, print:'Solid', cat:'coord', class:'p6', rating:4.4, ratings:880, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true},
+  {id:12, brand:'Dazzlers Couture', name:'Ajrakh Anarkali Wedding Set', price:3699, mrp:4999, print:'Ajrakh', cat:'anarkali', class:'p1', rating:4.5, ratings:1120, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'], stock:true},
+  {id:13, brand:'Dazzlers Couture', name:'Floral Daily Wear 3-Piece Set', price:2299, mrp:2999, print:'Floral', cat:'3pc', class:'p5', rating:3.9, ratings:150, sizes:['S','M','L','XL','2XL'], stock:false},
+  {id:14, brand:'Dazzlers Couture', name:'Bandhani Occasion 3-Piece Set', price:3999, mrp:5499, print:'Bandhani', cat:'3pc', class:'p2', rating:4.6, ratings:1340, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true},
+  {id:15, brand:'Dazzlers Couture', name:'Solid Office Co-ord Set', price:1799, mrp:2399, print:'Solid', cat:'coord', class:'p3', rating:4.0, ratings:275, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL'], stock:true},
+  {id:16, brand:'Dazzlers Couture', name:'Anarkali Wedding Guest Set', price:4299, mrp:5999, print:'Anarkali', cat:'anarkali', class:'p4', rating:4.7, ratings:2010, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL'], stock:true},
+  {id:17, brand:'Dazzlers Couture', name:'Ajrakh 2-Piece Straight Kurta Set', price:1299, mrp:2199, print:'Ajrakh', cat:'2pc', class:'p6', rating:4.2, ratings:466, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'], stock:true},
+  {id:18, brand:'Dazzlers Couture', name:'Solid Everyday 3-Piece Set', price:999, mrp:2199, print:'Solid', cat:'3pc', class:'p5', rating:4.0, ratings:198, sizes:['XS','S','M','L','XL','2XL','3XL'], stock:true},
+  {id:19, brand:'Dazzlers Couture', name:'Indigo Bandhani Anarkali Set', price:2999, mrp:4999, print:'Bandhani', cat:'anarkali', class:'p2', rating:4.8, ratings:312, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true,
+    images:[
+      {label:'Front View', src:'images/indigo-front.jpg'},
+      {label:'Back View', src:'images/indigo-back.jpg'},
+      {label:'Side Drape', src:'images/indigo-side.jpg'},
+      {label:'Neckline Detail', src:'images/indigo-neckline.png'}
+    ]},
+  {id:20, brand:'Dazzlers Couture', name:'Mustard Bandhani Anarkali Set', price:2999, mrp:4999, print:'Bandhani', cat:'anarkali', class:'p3', rating:4.8, ratings:288, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true,
+    images:[
+      {label:'Side View', src:'images/mustard-side.jpg'},
+      {label:'Back View', src:'images/mustard-back.png'},
+      {label:'Neckline Detail', src:'images/mustard-neckline.jpg'},
+      {label:'Hem Detail', src:'images/mustard-hem.jpg'}
+    ]},
+  {id:21, brand:'Dazzlers Couture', name:'Dress 1', price:2999, mrp:4999, print:'Solid', cat:'3pc', class:'p4', rating:4.6, ratings:340, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true,
+    images:[
+      {label:'Photo 1', src:'https://i.ibb.co/3y2jpDyJ/1784434392599.png'},
+      {label:'Photo 2', src:'https://i.ibb.co/bjjN0xB0/Screenshot-20260719-094321-Gallery.jpg'},
+      {label:'Photo 3', src:'https://i.ibb.co/bYhKqrP/Screenshot-20260719-094323-Gallery.jpg'},
+      {label:'Photo 4', src:'https://i.ibb.co/cK67c9Fv/Screenshot-20260719-094324-Gallery.jpg'}
+    ]},
+  {id:22, brand:'Dazzlers Couture', name:'Dress 2', price:2999, mrp:4999, print:'Solid', cat:'3pc', class:'p5', rating:4.6, ratings:210, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true,
+    images:[
+      {label:'Photo 1', src:'https://i.ibb.co/LXR95fbL/1784432506623.png'},
+      {label:'Photo 2', src:'https://i.ibb.co/Tq1hbSMt/Screenshot-20260719-094131-Gallery.jpg'},
+      {label:'Photo 3', src:'https://i.ibb.co/Q3r43gDf/Screenshot-20260719-094133-Gallery.jpg'},
+      {label:'Photo 4', src:'https://i.ibb.co/67kct604/Screenshot-20260719-094135-Gallery.jpg'},
+      {label:'Photo 5', src:'https://i.ibb.co/XkvKVJrY/Screenshot-20260719-094142-Gallery.jpg'},
+      {label:'Photo 6', src:'https://i.ibb.co/Vc07yTwJ/Screenshot-20260719-094147-Gallery.jpg'}
+    ]},
+  {id:23, brand:'Dazzlers Couture', name:'Dress 3', price:2999, mrp:4999, print:'Solid', cat:'2pc', class:'p6', rating:4.5, ratings:96, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true,
+    images:[
+      {label:'Photo 1', src:'https://i.ibb.co/prvYXVCw/IMG-20260718-WA0002.jpg'},
+      {label:'Photo 2', src:'https://i.ibb.co/fzF4yD21/1784434207310.png'}
+    ]},
+  {id:24, brand:'Dazzlers Couture', name:'Dress 4', price:2999, mrp:4999, print:'Solid', cat:'coord', class:'p2', rating:4.5, ratings:58, sizes:['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'], stock:true,
+    images:[
+      {label:'Photo 1', src:'https://i.ibb.co/1GM2bCkS/IMG-20260718-WA0003.jpg'}
+    ]}
+];
+
+let state = { cat:'all', deal:null, search:'', sort:'popularity', prices:[], prints:[], sizes:[] };
+let wishlist = [];
+let bag = [];
+let addresses = [];
+let selectedAddressId = null;
+let orderCounter = 10482;
+
+function money(n){ return '₹' + n.toLocaleString('en-IN'); }
+
+/* ---- Shared thumbnail helper: use real photo if available, else pattern placeholder ---- */
+function thumbSrc(p){ return (p.images && p.images.length && p.images[0].src) ? p.images[0].src : null; }
+function thumbTag(p){
+  const src = thumbSrc(p);
+  return src ? `<img src="${src}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover;">` : '';
+}
+function thumbLabel(p){ return thumbSrc(p) ? '' : 'Kurta photo'; }
+
+function matchesPrice(price, ranges){
+  if(ranges.length===0) return true;
+  return ranges.some(r=>{ const [lo,hi]=r.split('-').map(Number); return price>=lo && price<=hi; });
+}
+
+function filteredProducts(){
+  let list = products.filter(p=>{
+    const catOk = state.cat==='all' || p.cat===state.cat;
+    const dealOk = !state.deal || (state.deal==='under1500' && p.price<1500) || (state.deal==='over50' && (1-p.price/p.mrp)>=0.5);
+    const searchOk = !state.search || (p.name+' '+p.print).toLowerCase().includes(state.search.toLowerCase());
+    const priceOk = matchesPrice(p.price, state.prices);
+    const printOk = state.prints.length===0 || state.prints.includes(p.print);
+    const sizeOk = state.sizes.length===0 || state.sizes.some(s=>p.sizes.includes(s));
+    return catOk && dealOk && searchOk && priceOk && printOk && sizeOk;
+  });
+  switch(state.sort){
+    case 'price-low': list.sort((a,b)=>a.price-b.price); break;
+    case 'price-high': list.sort((a,b)=>b.price-a.price); break;
+    case 'discount': list.sort((a,b)=>(1-b.price/b.mrp)-(1-a.price/a.mrp)); break;
+    case 'new': list.sort((a,b)=>b.id-a.id); break;
+    default: list.sort((a,b)=>b.ratings-a.ratings);
+  }
+  return list;
+}
+
+function render(){
+  const list = filteredProducts();
+  document.getElementById('resultCount').textContent = list.length + ' piece' + (list.length!==1?'s':'');
+  const grid = document.getElementById('productGrid');
+  grid.innerHTML = '';
+  if(list.length===0){
+    grid.innerHTML = '<div class="empty">No pieces match your filters. Try clearing a few.</div>';
+    return;
+  }
+  list.forEach(p=>{
+    const off = Math.round((1-p.price/p.mrp)*100);
+    const card = document.createElement('div');
+    card.className = 'card ' + p.class;
+    card.style.cursor = 'pointer';
+    card.onclick = ()=>openProduct(p.id);
+    card.innerHTML = `
+      <div class="card-img" data-label="${thumbLabel(p)}">
+        ${thumbTag(p)}
+        ${p.stock===false ? '<div class="stock-ribbon">Back in Stock</div>' : ''}
+        <button class="fav-btn ${wishlist.includes(p.id)?'active':''}" onclick="toggleWishlist(event,${p.id},this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1B2A4D" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        </button>
+      </div>
+      <div class="card-info">
+        <div class="card-rating">★ ${p.rating} (${(p.ratings/1000).toFixed(1)}K)</div>
+        <div class="card-brand">${p.brand}</div>
+        <div class="card-name">${p.name}</div>
+        <div class="card-cat">${p.cat==='3pc'?'3 Pc Set':p.cat==='2pc'?'2 Pc Set':p.cat==='coord'?'Co-ord Set':'Anarkali'}</div>
+        <div class="price-row">
+          <span class="price-now">${money(p.price)}</span>
+          <span class="price-was">${money(p.mrp)}</span>
+          <span class="price-off">-${off}%</span>
+        </div>
+        <button class="bag-btn" onclick="addToBag(event,${p.id},this)">Add to Bag</button>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* ---- Tool bar panels ---- */
+function togglePanel(name){
+  const panel = document.getElementById('panel-'+name);
+  const isOpen = panel.classList.contains('open');
+  closePanels();
+  if(!isOpen) panel.classList.add('open');
+  document.getElementById(name+'Toggle').classList.toggle('active', !isOpen);
+}
+function closePanels(){
+  document.querySelectorAll('.tool-panel').forEach(p=>p.classList.remove('open'));
+}
+
+document.getElementById('sortOptions').addEventListener('click', e=>{
+  if(!e.target.dataset.sort) return;
+  document.querySelectorAll('#sortOptions .pill-option').forEach(el=>el.classList.remove('active'));
+  e.target.classList.add('active');
+  state.sort = e.target.dataset.sort;
+  document.getElementById('sortToggle').classList.add('active');
+  render();
+});
+
+document.getElementById('priceOptions').addEventListener('click', e=>{
+  if(!e.target.dataset.price) return;
+  e.target.classList.toggle('active');
+  const r = e.target.dataset.price;
+  if(state.prices.includes(r)) state.prices = state.prices.filter(x=>x!==r);
+  else state.prices.push(r);
+  document.getElementById('filterToggle').classList.toggle('active', state.prices.length>0 || state.prints.length>0);
+  render();
+});
+
+document.getElementById('printOptions').addEventListener('click', e=>{
+  if(!e.target.dataset.print) return;
+  e.target.classList.toggle('active');
+  const pr = e.target.dataset.print;
+  if(state.prints.includes(pr)) state.prints = state.prints.filter(x=>x!==pr);
+  else state.prints.push(pr);
+  document.getElementById('filterToggle').classList.toggle('active', state.prices.length>0 || state.prints.length>0);
+  render();
+});
+
+document.getElementById('sizeOptions').addEventListener('click', e=>{
+  if(!e.target.dataset.size) return;
+  e.target.classList.toggle('active');
+  const s = e.target.dataset.size;
+  if(state.sizes.includes(s)) state.sizes = state.sizes.filter(x=>x!==s);
+  else state.sizes.push(s);
+  document.getElementById('sizeToggle').classList.toggle('active', state.sizes.length>0);
+  render();
+});
+
+/* ---- Category pills ---- */
+document.getElementById('catScroll').addEventListener('click', e=>{
+  const item = e.target.closest('.cat-item');
+  if(!item) return;
+  document.querySelectorAll('.cat-item').forEach(el=>el.classList.remove('active'));
+  item.classList.add('active');
+  state.cat = item.dataset.cat;
+  render();
+});
+
+/* ---- Deal chips ---- */
+document.querySelectorAll('.deal-chip').forEach(chip=>{
+  chip.addEventListener('click', ()=>{
+    const wasActive = chip.classList.contains('active');
+    document.querySelectorAll('.deal-chip').forEach(c=>c.classList.remove('active'));
+    if(wasActive){ state.deal = null; }
+    else{ chip.classList.add('active'); state.deal = chip.dataset.deal; }
+    render();
+  });
+});
+
+/* ---- Search ---- */
+function toggleSearch(){
+  const bar = document.getElementById('searchBar');
+  bar.style.display = bar.style.display==='none' ? 'block' : 'none';
+  if(bar.style.display==='block') document.getElementById('searchInput').focus();
+}
+function applySearch(v){
+  state.search = v;
+  render();
+}
+
+/* ---- Wishlist ---- */
+function toggleWishlist(e, id, el){
+  e.stopPropagation();
+  if(wishlist.includes(id)) wishlist = wishlist.filter(x=>x!==id);
+  else wishlist.push(id);
+  el.classList.toggle('active');
+  const badge = document.getElementById('wishBadge');
+  badge.textContent = wishlist.length;
+  badge.style.display = wishlist.length ? 'flex' : 'none';
+  document.getElementById('profileWishCount').textContent = '(' + wishlist.length + ')';
+}
+function renderWishDrawer(){
+  const body = document.getElementById('wishBody');
+  if(wishlist.length===0){
+    body.innerHTML = '<div class="drawer-empty">Your wishlist is empty.<br>Tap the heart on any piece to save it.</div>';
+    return;
+  }
+  body.innerHTML = wishlist.map(id=>{
+    const p = products.find(x=>x.id===id);
+    return `<div class="drawer-item" style="cursor:pointer;" onclick="closeDrawers(); openProduct(${p.id})">
+      <div class="thumb ${p.class} card-img">${thumbTag(p)}</div>
+      <div class="meta">
+        <div class="name">${p.name}</div>
+        <div class="price">${money(p.price)}</div>
+        <div class="remove" onclick="event.stopPropagation(); removeFromWishlist(${p.id})">Remove</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+function removeFromWishlist(id){
+  wishlist = wishlist.filter(x=>x!==id);
+  const badge = document.getElementById('wishBadge');
+  badge.textContent = wishlist.length;
+  badge.style.display = wishlist.length ? 'flex' : 'none';
+  document.getElementById('profileWishCount').textContent = '(' + wishlist.length + ')';
+  renderWishDrawer();
+  document.querySelectorAll('.fav-btn, .pdp-action-btn.wish').forEach(el=>{});
+  render();
+  if(document.getElementById('view-pdp').style.display==='block') renderPDP();
+}
+
+/* ---- Bag ---- */
+function addToBag(e, id, btn){
+  e.stopPropagation();
+  bag.push(id);
+  const badge = document.getElementById('bagBadge');
+  badge.textContent = bag.length;
+  badge.style.display = 'flex';
+  btn.textContent = 'Added ✓';
+  btn.classList.add('added');
+  setTimeout(()=>{ btn.textContent='Add to Bag'; btn.classList.remove('added'); }, 1100);
+  renderBagDrawer();
+  toast('Added to bag');
+}
+function changeBagQty(id, delta){
+  if(delta>0){
+    bag.push(id);
+  } else {
+    const idx = bag.indexOf(id);
+    if(idx>-1) bag.splice(idx,1);
+  }
+  const badge = document.getElementById('bagBadge');
+  badge.textContent = bag.length;
+  badge.style.display = bag.length ? 'flex' : 'none';
+  renderBagDrawer();
+}
+function removeFromBag(id){
+  bag = bag.filter(x=>x!==id);
+  const badge = document.getElementById('bagBadge');
+  badge.textContent = bag.length;
+  badge.style.display = bag.length ? 'flex' : 'none';
+  renderBagDrawer();
+}
+function bagSubtotal(){
+  return bag.reduce((sum,id)=> sum + products.find(p=>p.id===id).price, 0);
+}
+function renderBagDrawer(){
+  const body = document.getElementById('bagBody');
+  const footer = document.getElementById('bagFooter');
+  if(bag.length===0){
+    body.innerHTML = '<div class="drawer-empty">Your bag is empty.<br>Add a piece to get started.</div>';
+    footer.style.display = 'none';
+    return;
+  }
+  const counts = {};
+  bag.forEach(id=>{ counts[id] = (counts[id]||0)+1; });
+  const subtotal = bagSubtotal();
+  const shippingFree = subtotal >= 999;
+  const shipping = shippingFree ? 0 : 99;
+
+  body.innerHTML = `
+    <div class="shipping-note ${shippingFree?'':'pending'}">
+      ${shippingFree ? '🎉 You\'ve unlocked FREE shipping!' : `Add ${money(999-subtotal)} more for FREE shipping`}
+    </div>
+  ` + Object.keys(counts).map(idStr=>{
+    const id = Number(idStr);
+    const p = products.find(x=>x.id===id);
+    const qty = counts[id];
+    return `<div class="bag-item-row">
+      <div class="thumb ${p.class} card-img">${thumbTag(p)}</div>
+      <div class="bag-item-meta">
+        <div class="nm">${p.name}</div>
+        <div class="pr">${money(p.price * qty)}</div>
+        <div class="qty-stepper">
+          <button onclick="changeBagQty(${id},-1)">−</button>
+          <span>${qty}</span>
+          <button onclick="changeBagQty(${id},1)">+</button>
+        </div>
+        <span class="remove" onclick="removeFromBag(${id})">Remove</span>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('bagTotal').textContent = money(subtotal + shipping);
+  footer.style.display = 'block';
+}
+
+/* ---- Drawers ---- */
+function openDrawer(which){
+  document.getElementById('overlay').classList.add('open');
+  document.getElementById(which+'Drawer').classList.add('open');
+  if(which==='bag') renderBagDrawer();
+  if(which==='wish') renderWishDrawer();
+  if(which==='address') renderAddressList();
+  if(which==='checkout') renderCheckoutBody();
+}
+function closeDrawers(){
+  document.getElementById('overlay').classList.remove('open');
+  document.querySelectorAll('.drawer').forEach(d=>d.classList.remove('open'));
+}
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(()=>t.classList.remove('show'), 2600);
+}
+
+/* ---- Addresses ---- */
+function renderAddressList(){
+  const list = document.getElementById('addressList');
+  document.getElementById('addAddressForm').style.display = 'none';
+  document.getElementById('addAddressToggle').style.display = 'block';
+  if(addresses.length===0){
+    list.innerHTML = '<div class="drawer-empty" style="padding:20px 0;">No saved addresses yet.</div>';
+    return;
+  }
+  list.innerHTML = addresses.map(a=>`
+    <div class="addr-card ${a.id===selectedAddressId?'selected':''}" onclick="selectAddress(${a.id})">
+      <div class="addr-radio"></div>
+      <div class="nm">${a.name} · ${a.phone}</div>
+      <div class="ln">${a.line}, ${a.city} - ${a.pin}</div>
+    </div>
+  `).join('');
+}
+function selectAddress(id){
+  selectedAddressId = id;
+  renderAddressList();
+  if(document.getElementById('checkoutDrawer').classList.contains('open')) renderCheckoutBody();
+}
+function showAddAddressForm(){
+  document.getElementById('addAddressForm').style.display = 'block';
+  document.getElementById('addAddressToggle').style.display = 'none';
+}
+function saveAddress(){
+  const name = document.getElementById('addrName').value.trim();
+  const phone = document.getElementById('addrPhone').value.trim();
+  const line = document.getElementById('addrLine').value.trim();
+  const city = document.getElementById('addrCity').value.trim();
+  const pin = document.getElementById('addrPin').value.trim();
+  if(!name || !phone || !line || !city || !pin){
+    toast('Please fill in all address fields.');
+    return;
+  }
+  const newAddr = {id:Date.now(), name, phone, line, city, pin};
+  addresses.push(newAddr);
+  selectedAddressId = newAddr.id;
+  ['addrName','addrPhone','addrLine','addrCity','addrPin'].forEach(id=>document.getElementById(id).value='');
+  renderAddressList();
+  toast('Address saved');
+  if(document.getElementById('checkoutDrawer').classList.contains('open')) renderCheckoutBody();
+}
+
+/* ---- Checkout & Orders ---- */
+function startCheckout(){
+  if(bag.length===0){ toast('Your bag is empty.'); return; }
+  closeDrawers();
+  openDrawer('checkout');
+}
+function renderCheckoutBody(){
+  document.getElementById('checkoutHeadTitle').textContent = 'Checkout';
+  const body = document.getElementById('checkoutBody');
+  const counts = {};
+  bag.forEach(id=>{ counts[id] = (counts[id]||0)+1; });
+  const subtotal = bagSubtotal();
+  const shippingFree = subtotal >= 999;
+  const shipping = shippingFree ? 0 : 99;
+  const total = subtotal + shipping;
+
+  const itemsHtml = Object.keys(counts).map(idStr=>{
+    const id = Number(idStr);
+    const p = products.find(x=>x.id===id);
+    const qty = counts[id];
+    return `<div class="checkout-summary-item">
+      <div class="thumb ${p.class} card-img">${thumbTag(p)}</div>
+      <div class="meta">
+        <div class="nm">${p.name}</div>
+        <div>Qty ${qty} · ${money(p.price)}</div>
+      </div>
+    </div>`;
+  }).join('');
+
+  const addressHtml = addresses.length ? addresses.map(a=>`
+    <div class="addr-card ${a.id===selectedAddressId?'selected':''}" onclick="selectAddress(${a.id})">
+      <div class="addr-radio"></div>
+      <div class="nm">${a.name} · ${a.phone}</div>
+      <div class="ln">${a.line}, ${a.city} - ${a.pin}</div>
+    </div>
+  `).join('') : '<div class="drawer-empty" style="padding:14px 0;">No saved address. Add one to continue.</div>';
+
+  body.innerHTML = `
+    <div class="pdp-section-title" style="margin-top:0;">Delivery Address</div>
+    ${addressHtml}
+    <button class="addr-add-btn" onclick="toggleCheckoutAddressForm()">+ Add New Address</button>
+    <div id="checkoutAddrForm" style="display:none;" class="addr-form">
+      <input id="coAddrName" type="text" placeholder="Full name">
+      <input id="coAddrPhone" type="tel" placeholder="Phone number">
+      <input id="coAddrLine" type="text" placeholder="House no, street, area">
+      <div class="addr-form-row">
+        <input id="coAddrCity" type="text" placeholder="City">
+        <input id="coAddrPin" type="text" placeholder="Pincode">
+      </div>
+      <button class="form-submit" onclick="saveCheckoutAddress()">Save & Use This Address</button>
+    </div>
+
+    <div class="pdp-section-title">Order Summary</div>
+    ${itemsHtml}
+    <div style="margin-top:14px;">
+      <div class="drawer-line"><span>Subtotal</span><span>${money(subtotal)}</span></div>
+      <div class="drawer-line"><span>Shipping</span><span>${shippingFree ? 'FREE' : money(shipping)}</span></div>
+      <div class="drawer-line grand"><span>Total</span><span>${money(total)}</span></div>
+    </div>
+    <button class="checkout-place-btn" id="placeOrderBtn" onclick="placeOrder()" ${selectedAddressId?'':'disabled'}>
+      ${selectedAddressId ? 'Place Order · ' + money(total) : 'Select an address to continue'}
+    </button>
+  `;
+}
+function toggleCheckoutAddressForm(){
+  const form = document.getElementById('checkoutAddrForm');
+  form.style.display = form.style.display==='block' ? 'none' : 'block';
+}
+function saveCheckoutAddress(){
+  const name = document.getElementById('coAddrName').value.trim();
+  const phone = document.getElementById('coAddrPhone').value.trim();
+  const line = document.getElementById('coAddrLine').value.trim();
+  const city = document.getElementById('coAddrCity').value.trim();
+  const pin = document.getElementById('coAddrPin').value.trim();
+  if(!name || !phone || !line || !city || !pin){
+    toast('Please fill in all address fields.');
+    return;
+  }
+  const newAddr = {id:Date.now(), name, phone, line, city, pin};
+  addresses.push(newAddr);
+  selectedAddressId = newAddr.id;
+  renderCheckoutBody();
+  toast('Address added');
+}
+function placeOrder(){
+  if(!selectedAddressId || bag.length===0) return;
+  const orderId = 'DC' + (orderCounter++);
+  const total = bagSubtotal() + (bagSubtotal()>=999 ? 0 : 99);
+  document.getElementById('checkoutHeadTitle').textContent = 'Order Confirmed';
+  document.getElementById('checkoutBody').innerHTML = `
+    <div class="order-success">
+      <div class="tick">✓</div>
+      <h2>Order Placed!</h2>
+      <p>Order <strong>#${orderId}</strong> · ${money(total)}</p>
+      <p>Estimated delivery in 5–7 business days.</p>
+      <p>A confirmation has been sent to your registered phone number.</p>
+      <button class="continue-btn" onclick="finishOrder()">Continue Shopping</button>
+    </div>
+  `;
+  bag = [];
+  document.getElementById('bagBadge').style.display = 'none';
+}
+function finishOrder(){
+  closeDrawers();
+  goBack();
+}
+
+/* ======================================================
+   PRODUCT DETAIL PAGE
+   ====================================================== */
+const colorPalette = [
+  {cls:'p1', name:'Maroon'},
+  {cls:'p2', name:'Wine'},
+  {cls:'p3', name:'Antique Gold'},
+  {cls:'p4', name:'Rosewood'},
+  {cls:'p5', name:'Olive'},
+  {cls:'p6', name:'Aubergine'}
+];
+
+const reviewBank = [
+  {name:'Priya, Hyderabad', stars:5, date:'Jun 14, 2026', text:'Ordered a 4XL and the fit is exactly true to the size chart. First brand that got a plus size right.'},
+  {name:'Ananya, Pune', stars:4, date:'May 28, 2026', text:'Colour is a touch deeper in hand than the photos, but the fabric quality is excellent for the price.'},
+  {name:'Meera, Bengaluru', stars:5, date:'May 9, 2026', text:'Block print held up through several washes. Ordered a second set in another colourway already.'},
+  {name:'Divya, Chennai', stars:4, date:'Apr 22, 2026', text:'Comfortable for a full day at work. Pants run slightly long, easy to hem though.'}
+];
+let productReviews = {};
+function getReviewsFor(id){
+  if(!productReviews[id]) productReviews[id] = JSON.parse(JSON.stringify(reviewBank));
+  return productReviews[id];
+}
+let selectedStars = 0;
+
+let pdpState = { productId:null, colorIdx:0, selectedSize:null, ymalTab:'all', galleryIdx:0 };
+
+function getProductColors(p){
+  const startIdx = colorPalette.findIndex(c=>c.cls===p.class);
+  const ordered = [...colorPalette.slice(startIdx), ...colorPalette.slice(0,startIdx)];
+  return ordered.slice(0,3);
+}
+
+function openProduct(id){
+  pdpState.productId = id;
+  pdpState.colorIdx = 0;
+  pdpState.selectedSize = null;
+  pdpState.ymalTab = 'all';
+  expandedReviews = new Set();
+  selectedStars = 0;
+  renderPDP();
+  document.getElementById('view-listing').style.display = 'none';
+  document.getElementById('view-pdp').style.display = 'block';
+  window.scrollTo({top:0, behavior:'instant'});
+  closePanels();
+  closeDrawers();
+}
+
+function goBack(){
+  document.getElementById('view-pdp').style.display = 'none';
+  document.getElementById('view-listing').style.display = 'block';
+  window.scrollTo({top:0, behavior:'instant'});
+}
+function headerBack(){
+  if(document.getElementById('view-pdp').style.display === 'block'){
+    goBack();
+  } else if(history.length>1){
+    history.back();
+  }
+}
+
+function currentPdpProduct(){
+  return products.find(p=>p.id===pdpState.productId);
+}
+
+function renderPDP(){
+  const p = currentPdpProduct();
+  if(!p) return;
+  const off = Math.round((1-p.price/p.mrp)*100);
+  const colors = getProductColors(p);
+  const activeColor = colors[pdpState.colorIdx];
+
+  pdpState.galleryIdx = 0;
+  renderGallery(p, activeColor.cls);
+  document.getElementById('pdpRatingBadge').textContent = `★ ${p.rating} · ${(p.ratings/1000).toFixed(1)}K`;
+  document.getElementById('pdpBrand').textContent = p.brand;
+  document.getElementById('pdpName').textContent = p.name;
+  document.getElementById('pdpPriceNow').textContent = money(p.price);
+  document.getElementById('pdpPriceWas').textContent = money(p.mrp);
+  document.getElementById('pdpPriceOff').textContent = off + '% OFF';
+  document.getElementById('pdpMegaDeal').innerHTML = 'MEGA DEAL &nbsp; Get at ' + money(Math.round(p.price*0.94));
+  document.getElementById('pdpExtraOff').textContent = 'Extra ' + money(Math.round(p.price*0.06)) + ' Off';
+
+  const wishBtn = document.getElementById('pdpWishBtn');
+  wishBtn.classList.toggle('active', wishlist.includes(p.id));
+
+  document.getElementById('pdpColors').innerHTML = colors.map((c,i)=>`
+    <div class="pdp-color-swatch ${c.cls} ${i===pdpState.colorIdx?'active':''}" onclick="selectColor(${i})" title="${c.name}"></div>
+  `).join('') + `<div style="align-self:center; font-size:0.8rem; color:var(--muted);">${activeColor.name}</div>`;
+
+  document.getElementById('pdpSizes').innerHTML = ['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','7XL','8XL','9XL','10XL'].map(s=>{
+    const avail = p.sizes.includes(s);
+    const active = pdpState.selectedSize===s;
+    return `<div class="pdp-size-chip ${!avail?'oos':''} ${active?'active':''}" ${avail?`onclick="selectSize('${s}')"`:''}>${s}</div>`;
+  }).join('');
+  document.getElementById('pdpSizeWarning').style.display = 'none';
+
+  document.getElementById('pdpDesc').textContent = `A timeless fusion of clean, modern lines and traditional hand-block detailing. The ${p.print.toLowerCase()} print is stamped by hand, and the straight silhouette drapes vertically for a flattering, effortless look that pairs easily with the included bottoms.`;
+  document.getElementById('pdpDetailsTable').innerHTML = `
+    <div><span>Print</span><span>${p.print}</span></div>
+    <div><span>Fabric</span><span>100% Pure Cotton</span></div>
+    <div><span>Set includes</span><span>${p.cat==='3pc'?'Kurta + Bottoms + Dupatta':p.cat==='coord'?'Kurti + Palazzo':'Kurta + Bottoms'}</span></div>
+    <div><span>Wash care</span><span>Hand wash, cold water</span></div>
+    <div><span>Model fit</span><span>Model (5'8") wears size M</span></div>
+  `;
+
+  const addBtn = document.getElementById('pdpAddBagBtn');
+  addBtn.textContent = 'Add to Bag';
+  addBtn.classList.remove('added');
+
+  renderPdpSimilar(p);
+  renderPdpReviews(p);
+  renderYmal();
+}
+
+function selectColor(i){
+  pdpState.colorIdx = i;
+  renderPDP();
+}
+
+/* ---- Photo Gallery (multiple angles per product) ---- */
+function getGalleryImages(p){
+  // Real photos: set p.images = [{label:'Front', src:'images/product1-front.jpg'}, ...] in the products array.
+  // Until then, these labeled placeholders show where each angle will go.
+  if(p.images && p.images.length) return p.images;
+  return [
+    {label:'Front View'},
+    {label:'Back View'},
+    {label:'Side Drape'},
+    {label:'Fabric Close-up'}
+  ];
+}
+
+function renderGallery(p, colorCls){
+  const images = getGalleryImages(p);
+  const track = document.getElementById('pdpGalleryTrack');
+  const dots = document.getElementById('pdpGalleryDots');
+  const thumbs = document.getElementById('pdpGalleryThumbs');
+
+  track.innerHTML = images.map(img=>
+    img.src
+      ? `<div class="pdp-gallery-slide"><img src="${img.src}" alt="${img.label||p.name}"></div>`
+      : `<div class="pdp-gallery-slide placeholder ${colorCls}" data-label="${img.label}"></div>`
+  ).join('');
+
+  dots.innerHTML = images.map((img,i)=>
+    `<div class="seg ${i===pdpState.galleryIdx?'active':''}" onclick="galleryGoto(${i})"></div>`
+  ).join('');
+
+  thumbs.innerHTML = images.map((img,i)=>
+    img.src
+      ? `<div class="pdp-gallery-thumb ${i===pdpState.galleryIdx?'active':''}" onclick="galleryGoto(${i})"><img src="${img.src}" alt="${img.label||''}"></div>`
+      : `<div class="pdp-gallery-thumb ${colorCls} ${i===pdpState.galleryIdx?'active':''}" onclick="galleryGoto(${i})"></div>`
+  ).join('');
+
+  updateGalleryPosition();
+}
+
+function updateGalleryPosition(){
+  const track = document.getElementById('pdpGalleryTrack');
+  track.style.transform = `translateX(-${pdpState.galleryIdx * 100}%)`;
+  document.querySelectorAll('#pdpGalleryDots .seg').forEach((d,i)=>d.classList.toggle('active', i===pdpState.galleryIdx));
+  document.querySelectorAll('#pdpGalleryThumbs .pdp-gallery-thumb').forEach((t,i)=>t.classList.toggle('active', i===pdpState.galleryIdx));
+}
+
+function galleryGoto(i){
+  pdpState.galleryIdx = i;
+  updateGalleryPosition();
+}
+function galleryNext(){
+  const p = currentPdpProduct();
+  const total = getGalleryImages(p).length;
+  pdpState.galleryIdx = (pdpState.galleryIdx + 1) % total;
+  updateGalleryPosition();
+}
+function galleryPrev(){
+  const p = currentPdpProduct();
+  const total = getGalleryImages(p).length;
+  pdpState.galleryIdx = (pdpState.galleryIdx - 1 + total) % total;
+  updateGalleryPosition();
+}
+
+/* swipe support */
+(function(){
+  let startX = 0;
+  const gallery = document.getElementById('pdpGallery');
+  gallery.addEventListener('touchstart', e=>{ startX = e.touches[0].clientX; }, {passive:true});
+  gallery.addEventListener('touchend', e=>{
+    const dx = e.changedTouches[0].clientX - startX;
+    if(dx > 40) galleryPrev();
+    else if(dx < -40) galleryNext();
+  }, {passive:true});
+})();
+function selectSize(s){
+  pdpState.selectedSize = s;
+  document.querySelectorAll('.pdp-size-chip').forEach(el=>{
+    el.classList.toggle('active', el.textContent===s);
+  });
+  document.getElementById('pdpSizeWarning').style.display = 'none';
+}
+
+function pdpToggleWishlist(){
+  const p = currentPdpProduct();
+  if(wishlist.includes(p.id)) wishlist = wishlist.filter(x=>x!==p.id);
+  else wishlist.push(p.id);
+  const badge = document.getElementById('wishBadge');
+  badge.textContent = wishlist.length;
+  badge.style.display = wishlist.length ? 'flex' : 'none';
+  document.getElementById('profileWishCount').textContent = '(' + wishlist.length + ')';
+  document.getElementById('pdpWishBtn').classList.toggle('active', wishlist.includes(p.id));
+}
+
+function pdpShare(){
+  const p = currentPdpProduct();
+  const shareText = p.brand + ' — ' + p.name + ' (' + money(p.price) + ')';
+  if(navigator.share){
+    navigator.share({title:p.name, text:shareText}).catch(()=>{});
+  } else {
+    alert('Share: ' + shareText);
+  }
+}
+
+function requireSize(){
+  if(!pdpState.selectedSize){
+    document.getElementById('pdpSizeWarning').style.display = 'block';
+    document.getElementById('pdpSizeWarning').scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  return true;
+}
+
+function pdpAddToBag(){
+  if(!requireSize()) return;
+  const p = currentPdpProduct();
+  bag.push(p.id);
+  const badge = document.getElementById('bagBadge');
+  badge.textContent = bag.length;
+  badge.style.display = 'flex';
+  const btn = document.getElementById('pdpAddBagBtn');
+  btn.textContent = 'Added ✓';
+  btn.classList.add('added');
+  setTimeout(()=>{ btn.textContent='Add to Bag'; btn.classList.remove('added'); }, 1200);
+  renderBagDrawer();
+}
+
+function pdpBuyNow(){
+  if(!requireSize()) return;
+  const p = currentPdpProduct();
+  if(!bag.includes(p.id)) bag.push(p.id);
+  const badge = document.getElementById('bagBadge');
+  badge.textContent = bag.length;
+  badge.style.display = 'flex';
+  startCheckout();
+}
+
+function renderPdpSimilar(p){
+  const similar = products.filter(x=>x.id!==p.id && (x.print===p.print || x.cat===p.cat)).slice(0,8);
+  document.getElementById('pdpSimilar').innerHTML = similar.map(s=>{
+    const off = Math.round((1-s.price/s.mrp)*100);
+    return `<div class="mini-card" onclick="openProduct(${s.id})">
+      <div class="mini-img ${s.class}" data-label="${thumbLabel(s)}">${thumbTag(s)}</div>
+      <div class="mini-info">
+        <div class="mini-rating">★ ${s.rating}</div>
+        <div class="mini-name">${s.brand} — ${s.name}</div>
+        <div class="mini-price"><span class="now">${money(s.price)}</span><span class="was">${money(s.mrp)}</span><span class="mini-off">${off}% OFF</span></div>
+        <button class="mini-addbag" onclick="event.stopPropagation(); miniAddToBag(${s.id}, this)">Add to Bag</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function miniAddToBag(id, btn){
+  bag.push(id);
+  const badge = document.getElementById('bagBadge');
+  badge.textContent = bag.length;
+  badge.style.display = 'flex';
+  btn.textContent = 'Added ✓';
+  btn.classList.add('added');
+  setTimeout(()=>{ btn.textContent='Add to Bag'; btn.classList.remove('added'); }, 1100);
+  renderBagDrawer();
+}
+
+function renderPdpReviews(p){
+  document.getElementById('pdpRRScore').innerHTML = p.rating + ' ★';
+  document.getElementById('pdpRRCounts').textContent = (p.ratings).toLocaleString('en-IN') + ' ratings · ' + Math.round(p.ratings/6) + ' reviews';
+  document.getElementById('pdpRRPhotos').innerHTML = `
+    <div class="rr-photo p2"></div>
+    <div class="rr-photo p4"></div>
+    <div class="rr-photo p5"></div>
+    <div class="rr-photo more">+${Math.round(p.ratings/40)}</div>
+  `;
+  const reviews = getReviewsFor(p.id);
+  document.getElementById('pdpReviews').innerHTML = reviews.map((r,i)=>`
+    <div class="review-card">
+      <div class="review-top">
+        <span class="review-star">${r.stars} ★</span>
+        <span class="review-date">${r.date}</span>
+      </div>
+      <div class="review-text" id="review-${i}">
+        ${r.text.length>90 && !expandedReviews.has(i) ? r.text.slice(0,90)+'… <span class="readmore" onclick="expandReview('+i+')">read more</span>' : r.text}
+      </div>
+      <div style="font-size:0.76rem; color:var(--muted); margin-top:8px;">— ${r.name}</div>
+    </div>
+  `).join('');
+  document.getElementById('reviewForm').style.display = 'none';
+  document.getElementById('reviewFormToggle').style.display = 'block';
+  document.querySelectorAll('#starPicker span').forEach(s=>s.classList.remove('filled'));
+  selectedStars = 0;
+}
+let expandedReviews = new Set();
+function expandReview(i){
+  expandedReviews.add(i);
+  renderPdpReviews(currentPdpProduct());
+}
+
+document.getElementById('ymalTabs').addEventListener('click', e=>{
+  const tab = e.target.closest('.ymal-tab');
+  if(!tab) return;
+  document.querySelectorAll('.ymal-tab').forEach(t=>t.classList.remove('active'));
+  tab.classList.add('active');
+  pdpState.ymalTab = tab.dataset.tab;
+  renderYmal();
+});
+
+function renderYmal(){
+  const p = currentPdpProduct();
+  if(!p) return;
+  let list;
+  if(pdpState.ymalTab==='similar'){
+    list = products.filter(x=>x.id!==p.id && x.print===p.print);
+  } else if(pdpState.ymalTab==='fav'){
+    list = products.filter(x=>x.id!==p.id && x.rating>=4.4);
+  } else {
+    list = products.filter(x=>x.id!==p.id);
+  }
+  const grid = document.getElementById('pdpYmalGrid');
+  grid.innerHTML = list.slice(0,8).map(item=>{
+    const off = Math.round((1-item.price/item.mrp)*100);
+    return `<div class="card ${item.class}" style="cursor:pointer;" onclick="openProduct(${item.id})">
+      <div class="card-img" data-label="${thumbLabel(item)}">
+        ${thumbTag(item)}
+        ${item.stock===false ? '<div class="stock-ribbon">Back in Stock</div>' : ''}
+        <button class="fav-btn ${wishlist.includes(item.id)?'active':''}" onclick="toggleWishlist(event,${item.id},this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1B2A4D" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        </button>
+      </div>
+      <div class="card-info">
+        <div class="card-rating">★ ${item.rating} (${(item.ratings/1000).toFixed(1)}K)</div>
+        <div class="card-brand">${item.brand}</div>
+        <div class="card-name">${item.name}</div>
+        <div class="price-row">
+          <span class="price-now">${money(item.price)}</span>
+          <span class="price-was">${money(item.mrp)}</span>
+          <span class="price-off">-${off}%</span>
+        </div>
+        <button class="bag-btn" onclick="event.stopPropagation(); addToBag(event,${item.id},this)">Add to Bag</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+document.getElementById('starPicker').addEventListener('click', e=>{
+  const span = e.target.closest('span[data-v]');
+  if(!span) return;
+  selectedStars = Number(span.dataset.v);
+  document.querySelectorAll('#starPicker span').forEach(s=>{
+    s.classList.toggle('filled', Number(s.dataset.v) <= selectedStars);
+  });
+});
+
+function showReviewForm(){
+  document.getElementById('reviewForm').style.display = 'block';
+  document.getElementById('reviewFormToggle').style.display = 'none';
+}
+
+function submitReview(){
+  const p = currentPdpProduct();
+  if(!p) return;
+  if(selectedStars===0){ toast('Please select a star rating.'); return; }
+  const text = document.getElementById('reviewText').value.trim();
+  if(!text){ toast('Please write a few words about the product.'); return; }
+  const name = document.getElementById('reviewName').value.trim() || 'You';
+
+  const reviews = getReviewsFor(p.id);
+  reviews.unshift({name, stars:selectedStars, date:'Today', text});
+
+  const newRatingsCount = p.ratings + 1;
+  p.rating = Math.round(((p.rating*p.ratings) + selectedStars) / newRatingsCount * 10) / 10;
+  p.ratings = newRatingsCount;
+
+  document.getElementById('reviewName').value = '';
+  document.getElementById('reviewText').value = '';
+  expandedReviews = new Set();
+  renderPdpReviews(p);
+  toast('Thanks for your review!');
+}
+
+render();
+</script>
+
+</body>
+</html>
